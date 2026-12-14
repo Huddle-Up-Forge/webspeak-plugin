@@ -20,6 +20,11 @@
       "id": "community.webspeak-tsbot",
       "repository": "https://github.com/yichen11818/webspeak-plugin-tsbot",
       "metadataPath": "plugin.json"
+    },
+    {
+      "id": "community.lobby-tools",
+      "repository": "https://github.com/JhHarry/webspeak-plugin-lobby-tools",
+      "metadataPath": "plugin.json"
     }
   ]
 }
